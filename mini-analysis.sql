@@ -1,5 +1,5 @@
 -- Analisis Sederhana Dataset The Look E-commerce
--- Nama   : Riki
+-- Nama   : Sarah
 -- Tools  : Google BigQuery
 
 
